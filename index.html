@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio — Luis Gabriel Duran Cortes</title>
+  <meta name="description" content="Portafolio profesional de Luis Gabriel Duran Cortes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <span class="dot"></span>
+        <span class="name">Luis Gabriel Duran Cortes</span>
+      </div>
+      <nav class="menu">
+        <a href="#educacion">Educación</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#skills">Skills</a>
+        <a href="#cursos">Cursos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="photo">
+        <img src="images/111.jpg" alt="Foto de perfil de Luis Gabriel Duran Cortes">
+      </div>
+
+      <!-- Contacto eliminado -->
+
+      <section class="card">
+        <h3 class="card-title">Idiomas</h3>
+        <div class="meter">
+          <div class="meter-top">
+            <span>Inglés</span><span>90%</span>
+          </div>
+          <progress value="90" max="100"></progress>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3 class="card-title">Referencias</h3>
+        <div class="ref">
+          <h4>ANA KAREN ALFARON SOSA</h4>
+          <p>Abogada</p>
+          <p><a href="mailto:afarronoz@gmail.com">afarronoz@gmail.com</a></p>
+          <p><a href="tel:+522281815372">+52 228 181 5372</a></p>
+        </div>
+        <div class="ref">
+          <h4>ROSALINA AUTRAN VELASCO</h4>
+          <p>Gerente</p>
+          <p><a href="mailto:lagrosilina7@hotmail.com">lagrosilina7@hotmail.com</a></p>
+          <p><a href="tel:+522727080935">+52 272 708 0935</a></p>
+        </div>
+      </section>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <section class="content">
+      <section class="hero">
+        <h1>TECNOLÓGIAS DE LA INFORMACIÓN<br>y Desarrollo de Software Multiplataforma</h1>
+        <p class="lead">Desarrollo web/móvil, soporte de sistemas, bases de datos y operaciones. Enfoque en ejecución, mejora continua y calidad.</p>
+      </section>
+
+      <section id="educacion" class="block">
+        <h2>Educación</h2>
+        <ul class="timeline">
+          <li>
+            <div class="time">2009–2014 / 2014–2017</div>
+            <div class="desc">
+              <h3>Instituto de Veracruz (Primaria y Secundaria)</h3>
+            </div>
+          </li>
+          <li>
+            <div class="time">2018–2021</div>
+            <div class="desc">
+              <h3>CBTIS 192</h3>
+              <p>Bachillerato con carrera de Programador.</p>
+            </div>
+          </li>
+          <li>
+            <div class="time">2021–actual</div>
+            <div class="desc">
+              <h3>Universidad Tecnológica del Centro de Veracruz</h3>
+              <p>T.S.U. y continuidad a Ingeniería en Desarrollo y Gestión de Software.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- EXPERIENCIA: Collage de cards de proyectos -->
+      <section id="experiencia" class="block">
+        <h2>Experiencia</h2>
+
+        <div class="collage">
+          <!-- Frangy -->
+          <article class="proj-card">
+            <figure class="thumb">
+              <img src="assets/frangy.jpg" alt="Captura del proyecto Frangy">
+              <figcaption>Frangy</figcaption>
+            </figure>
+            <div class="proj-body">
+              <h3>Frangy</h3>
+              <p>Aplicación enfocada en gestión y experiencia de usuario. Enfoque en UI limpia, autenticación y flujos CRUD.</p>
+              <ul class="tags">
+                <li>Ionic/Angular</li><li>API REST</li><li>Auth</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- App logística de abarrotería -->
+          <article class="proj-card">
+            <figure class="thumb">
+              <img src="assets/logistica-abarroteria.jpg" alt="Captura de app logística de abarrotería">
+              <figcaption>Logística de abarrotería</figcaption>
+            </figure>
+            <div class="proj-body">
+              <h3>App logística de abarrotería</h3>
+              <p>Rutas, inventarios y entregas. Optimización de tiempos con dashboards y alertas operativas.</p>
+              <ul class="tags">
+                <li>Maps</li><li>Notifs</li><li>Dashboards</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Aplicación de supermercado -->
+          <article class="proj-card">
+            <figure class="thumb">
+              <img src="assets/supermercado.jpg" alt="Captura de aplicación de supermercado">
+              <figcaption>Aplicación de supermercado</figcaption>
+            </figure>
+            <div class="proj-body">
+              <h3>Aplicación de supermercado</h3>
+              <p>Catálogo, carrito y pagos simulados. Gestión de productos y promociones.</p>
+              <ul class="tags">
+                <li>PWA</li><li>Carrito</li><li>Promos</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Extracción de datos masivos (UML) -->
+          <article class="proj-card">
+            <figure class="thumb">
+              <img src="assets/etl-uml.jpg" alt="Diagrama/ejecución de extracción de datos masivos UML">
+              <figcaption>Extracción de datos masivos (UML)</figcaption>
+            </figure>
+            <div class="proj-body">
+              <h3>Extracción de datos masivos (UML)</h3>
+              <p>Diseño UML para ETL, validaciones y cargas incrementales. Documentación técnica y scripts.</p>
+              <ul class="tags">
+                <li>UML</li><li>ETL</li><li>SQL/Python</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- (Opcional) Skills y Cursos: mantener anclas aunque el contenido se agregue luego -->
+     
+    </section>
+  </main>
+</body>
+</html>
